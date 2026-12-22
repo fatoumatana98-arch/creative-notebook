@@ -20,6 +20,7 @@
         Skip to main content
     </a>
 
+
 <header class="site-header">
     <div class="header-container">
 
@@ -27,7 +28,16 @@
             The Creative Notebook
         </a>
 
-        <nav class="site-nav" aria-label="Main navigation">
+        <button class="menu-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="main-navigation">
+            Menu
+        </button>
+
+        <nav class="site-nav"
+             id="main-navigation"
+             aria-label="Main navigation">
             <ul>
                 <li>
                     <a href="index.html" aria-current="page">Home</a>
@@ -56,17 +66,25 @@
     </div>
 </header>
 
-    <main id="main" tabindex="-1">
-        <h1>Explore your creative side.</h1>
+<main id="main" tabindex="-1">
+    <section class="page-section">
+        <div class="container">
 
-        <!-- Homepage content -->
-    </main>
+            <h1>Explore your creative side.</h1>
+
+            <!-- Homepage content -->
+
+        </div>
+    </section>
+</main>
 
 <footer class="site-footer">
     <div class="footer-container">
         <p>&copy; 2026 The Creative Notebook. Created by Hadjaaissat Barry.</p>
     </div>
 </footer>
+
+    <script src="js/main.js"></script>
 
 
 </body>

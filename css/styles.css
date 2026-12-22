@@ -19,3 +19,179 @@ select,
 textarea {
     font: inherit;
 }
+
+/* ==========================
+   Header and Navigation
+   ========================== */
+
+.site-header {
+    background: var(--nav-background);
+    border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.header-container {
+    max-width: var(--page-width);
+    margin-inline: auto;
+    padding: var(--content-padding);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.site-logo {
+    font-family: var(--headings-family);
+    font-size: var(--text-size-lg);
+    font-weight: var(--headings-weight);
+    color: var(--primary-text);
+    text-decoration: none;
+}
+
+/* Navigation links */
+
+.site-nav {
+    padding: 0;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav a {
+    display: inline-block;
+    font-size: var(--text-size-sm);
+    text-decoration: none;
+    padding-block: var(--space-1);
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Wide-screen navigation */
+
+@media (min-width: 1024px) {
+
+    .header-container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .site-nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: var(--space-4);
+    }
+}
+
+
+/* ==========================
+   Responsive Mobile Menu
+   ========================== */
+
+.menu-toggle {
+    display: none;
+}
+
+/* Mobile menu with JavaScript */
+
+.js-enabled .menu-toggle {
+    display: inline-flex;
+    align-self: flex-end;
+}
+
+.js-enabled .site-nav {
+    display: none;
+}
+
+/* Open navigation */
+
+.js-enabled .site-nav.is-open {
+    display: block;
+}
+
+/* Wide-screen navigation */
+
+@media (min-width: 1024px) {
+
+    .js-enabled .menu-toggle {
+        display: none;
+    }
+
+    .js-enabled .site-nav {
+        display: flex;
+    }
+}
+
+
+/* ==========================
+   Shared Page Layout
+   ========================== */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.page-section {
+    padding-block: var(--section-spacing);
+}
+
+/* ==========================
+   Footer
+   ========================== */
+
+.site-footer {
+    background: var(--alternate-background);
+    color: var(--alternate-text);
+    padding-block: var(--space-6);
+}
+
+.footer-container {
+    max-width: var(--page-width);
+    margin-inline: auto;
+    padding-inline: var(--content-padding);
+    text-align: center;
+}
+
+.site-footer p {
+    font-size: var(--text-size-sm);
+    margin: 0;
+}
+
+
+/* ==========================
+   Accessibility
+   ========================== */
+
+.skip-link {
+    position: absolute;
+    top: var(--space-2);
+    left: var(--space-2);
+
+    transform: translateY(-200%);
+
+    background: var(--button-background);
+    color: var(--button-text);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-small);
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+    color: var(--button-text);
+}
+
