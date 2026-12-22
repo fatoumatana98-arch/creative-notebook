@@ -943,3 +943,86 @@ main {
     }
 
 }
+
+
+/* ==========================
+   Creative Resources Page
+   ========================== */
+
+/* Note-Taking Methods */
+
+.methods-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+
+/* Responsive Video */
+
+.video-layout {
+    display: grid;
+    gap: var(--grid-gap);
+    align-items: center;
+}
+
+.video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: var(--radius-large);
+    background: var(--primary-text);
+}
+
+.video-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* External Resources */
+
+.resource-list {
+    display: grid;
+    gap: var(--space-6);
+}
+
+.resource-item {
+    padding-bottom: var(--space-6);
+    border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.resource-item:last-child {
+    border-bottom: 0;
+}
+
+
+/* Medium Screens */
+
+@media (min-width: 600px) {
+
+    .methods-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Wide Screens */
+
+@media (min-width: 960px) {
+
+    .video-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resource-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resource-item:last-child {
+        border-bottom: var(--border-width) solid var(--border-color);
+    }
+
+}
