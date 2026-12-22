@@ -475,3 +475,141 @@ main {
     height: 32px;
     border-radius: var(--radius-small);
 }
+
+
+/* ==========================
+   Typography Page
+   ========================== */
+
+/* Font Classification Grid */
+
+.type-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+.type-sample {
+    border-bottom: var(--border-width) solid var(--border-color);
+    padding-bottom: var(--space-4);
+}
+
+.type-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 160px;
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+
+    background: var(--alternate-background);
+    color: var(--primary-text);
+    border-radius: var(--radius-small);
+
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: var(--line-height-headings);
+}
+
+.serif {
+    font-family: var(--headings-family);
+}
+
+.sans-serif {
+    font-family: var(--base-family);
+}
+
+.decorative {
+    font-family: Copperplate, fantasy;
+}
+
+
+/* Typography Hierarchy */
+
+.hierarchy-layout {
+    display: grid;
+    align-items: center;
+    gap: var(--grid-gap);
+}
+
+.hierarchy-example {
+    background: var(--card-background);
+    color: var(--card-text);
+    padding: var(--content-padding);
+    border: var(--border-width) solid var(--card-border);
+    border-radius: var(--radius-large);
+}
+
+.example-title {
+    font-family: var(--headings-family);
+    font-size: var(--text-size-3xl);
+    font-weight: var(--headings-weight);
+    line-height: var(--line-height-headings);
+    margin-bottom: var(--space-4);
+}
+
+.example-subtitle {
+    font-family: var(--headings-family);
+    font-size: var(--text-size-xl);
+    font-weight: var(--headings-weight);
+    margin-bottom: var(--space-3);
+}
+
+
+/* Font Pairings */
+
+.pairing-card {
+    text-align: center;
+}
+
+.pairing-serif,
+.pairing-bold,
+.pairing-decorative {
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: var(--line-height-headings);
+    color: var(--action);
+}
+
+.pairing-serif {
+    font-family: var(--headings-family);
+}
+
+.pairing-bold {
+    font-family: var(--base-family);
+    font-weight: var(--headings-weight);
+}
+
+.pairing-decorative {
+    font-family: Copperplate, fantasy;
+}
+
+.pairing-sans {
+    font-family: var(--base-family);
+    font-size: var(--text-size-lg);
+    margin-bottom: var(--space-6);
+}
+
+
+/* Medium Screens */
+
+@media (min-width: 600px) {
+
+    .type-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Wide Screens */
+
+@media (min-width: 960px) {
+
+    .type-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .hierarchy-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
