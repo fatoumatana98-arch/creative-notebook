@@ -613,3 +613,191 @@ main {
     }
 
 }
+
+
+/* ==========================
+   Color Theory Page
+   ========================== */
+
+/* Color Wheel */
+
+.color-wheel-layout {
+    display: grid;
+    align-items: center;
+    gap: var(--grid-gap);
+}
+
+.color-wheel {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 1;
+    margin-inline: auto;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #d83b36 0deg 30deg,
+        #e86d32 30deg 60deg,
+        #f39a35 60deg 90deg,
+        #f3c645 90deg 120deg,
+        #e5df46 120deg 150deg,
+        #9cbc45 150deg 180deg,
+        #469b55 180deg 210deg,
+        #329a8a 210deg 240deg,
+        #397bc1 240deg 270deg,
+        #5956a5 270deg 300deg,
+        #874fa3 300deg 330deg,
+        #bd487b 330deg 360deg
+    );
+}
+
+
+/* Color Harmony Swatches */
+
+.color-swatches {
+    display: flex;
+    min-height: 100px;
+    margin-bottom: var(--space-4);
+    border-radius: var(--radius-small);
+    overflow: hidden;
+}
+
+.color-swatches span {
+    flex: 1;
+}
+
+.mono-light {
+    background: var(--action-100);
+}
+
+.mono-medium {
+    background: var(--action-400);
+}
+
+.mono-dark {
+    background: var(--action-700);
+}
+
+.analogous-one {
+    background: #9cbc45;
+}
+
+.analogous-two {
+    background: #469b55;
+}
+
+.analogous-three {
+    background: #329a8a;
+}
+
+.complementary-one {
+    background: #397bc1;
+}
+
+.complementary-two {
+    background: #f39a35;
+}
+
+
+/* Website Color Palette */
+
+.palette-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--grid-gap);
+}
+
+.palette-item > div {
+    height: 110px;
+    margin-bottom: var(--space-2);
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--radius-small);
+}
+
+.palette-item strong,
+.palette-item small {
+    display: block;
+}
+
+.palette-primary {
+    background: var(--primary-text);
+}
+
+.palette-secondary {
+    background: var(--alternate-background);
+}
+
+.palette-action {
+    background: var(--action);
+}
+
+.palette-accent {
+    background: var(--accent-200);
+}
+
+.palette-neutral {
+    background: var(--primary-background);
+}
+
+
+/* Color Coding Examples */
+
+.color-coding-list {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.coding-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    background: var(--card-background);
+    padding: var(--space-4);
+    border-radius: var(--radius-small);
+}
+
+.coding-color {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: var(--radius-small);
+}
+
+.coding-item h3,
+.coding-item p {
+    margin: 0;
+}
+
+.coding-green {
+    background: var(--action);
+}
+
+.coding-yellow {
+    background: var(--accent-200);
+}
+
+.coding-beige {
+    background: var(--alternate-background);
+}
+
+.coding-dark {
+    background: var(--primary-text);
+}
+
+
+/* Wide Screens */
+
+@media (min-width: 768px) {
+
+    .color-wheel-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .palette-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .color-coding-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
