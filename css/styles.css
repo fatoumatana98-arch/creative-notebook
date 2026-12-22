@@ -1095,3 +1095,77 @@ main {
     }
 
 }
+
+
+/* ==========================
+   Interactive Notebook Preview
+   ========================== */
+
+/* Method Selector */
+
+.preview-controls {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin-block: var(--space-6);
+}
+
+.preview-controls label {
+    font-weight: var(--headings-weight);
+}
+
+.preview-controls select {
+    width: 100%;
+    max-width: 400px;
+    min-height: 44px;
+
+    padding: var(--space-3);
+
+    font-family: var(--base-family);
+    color: var(--primary-text);
+    background: var(--card-background);
+
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--radius-small);
+}
+
+
+/* Preview Layout */
+
+.preview-layout {
+    display: grid;
+    gap: var(--grid-gap);
+    align-items: start;
+}
+
+.preview-image {
+    max-width: 480px;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.preview-image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-large);
+    border: var(--border-width) solid var(--border-color);
+}
+
+.preview-details {
+    background: var(--card-background);
+    color: var(--card-text);
+    padding: var(--content-padding);
+    border-radius: var(--radius-large);
+}
+
+
+/* Wide Screens */
+
+@media (min-width: 768px) {
+
+    .preview-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+    }
+
+}

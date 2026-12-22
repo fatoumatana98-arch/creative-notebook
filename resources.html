@@ -221,26 +221,103 @@
     </div>
 </section>
 
+<!-- Interactive Notebook Layout Preview -->
 
-    <!-- Interactive Feature -->
+<section class="page-section alternate"
+         id="layout-preview">
 
-    <section class="page-section alternate"
-             id="layout-preview">
+    <div class="container">
 
-        <div class="container">
+        <h2>Interactive Notebook Preview</h2>
 
-            <h2>Interactive Notebook Preview</h2>
+        <p>
+            Select a note-taking method to compare
+            how each layout organizes the same
+            graphic design information.
+        </p>
 
-            <p>
-                Compare different notebook layouts
-                and discover how each method organizes
-                information.
-            </p>
 
-            <!-- Interactive feature will be developed here -->
+        <!-- Method Selector -->
+
+        <div class="preview-controls">
+
+            <label for="method-select">
+                Choose a note-taking method:
+            </label>
+
+            <select id="method-select">
+
+                <option value="cornell">
+                    Cornell Method
+                </option>
+
+                <option value="outline">
+                    Outlining Method
+                </option>
+
+                <option value="mindmap">
+                    Mind Mapping Method
+                </option>
+
+                <option value="visual">
+                    Visual Note-Taking
+                </option>
+
+            </select>
 
         </div>
-    </section>
+
+
+        <!-- Notebook Preview -->
+
+        <div class="preview-layout">
+
+            <div class="preview-image">
+
+                <img id="notebook-image"
+                     src="images/cornell-notes.jpg"
+                     alt="Cornell notes with cues, main notes, and summary">
+
+            </div>
+
+
+            <!-- Changing Information -->
+
+            <div class="preview-details"
+                 aria-live="polite">
+
+                <h3 id="method-title">
+                    Cornell Method
+                </h3>
+
+                <p id="method-description">
+                    Divide your notebook page into cues,
+                    main notes, and a summary to organize
+                    information and support active recall.
+                </p>
+
+                <p>
+                    <strong>Best for:</strong>
+
+                    <span id="method-best">
+                        Lectures, textbook notes, and exam preparation.
+                    </span>
+                </p>
+
+                <a id="method-download"
+                   class="button"
+                   href="images/cornell-notes.jpg"
+                   download>
+                    Download Example
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
 
 
