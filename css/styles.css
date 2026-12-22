@@ -1026,3 +1026,25 @@ main {
     }
 
 }
+
+/* Note-Taking Method Images */
+
+.method-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.method-card > img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    background: var(--alternate-background);
+}
+
+.method-card .card-content {
+    flex: 1;
+}
+
+.method-card .card-content p:last-child {
+    margin-bottom: 0;
+}
