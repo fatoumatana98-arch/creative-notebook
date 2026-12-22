@@ -801,3 +801,145 @@ main {
     }
 
 }
+
+
+/* ==========================
+   Creative Process Page
+   ========================== */
+
+/* Sequential Process */
+
+.process-list {
+    display: grid;
+    gap: var(--space-6);
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-6);
+}
+
+.process-step {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-4);
+}
+
+.step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    background: var(--button-background);
+    color: var(--button-text);
+
+    font-family: var(--headings-family);
+    font-size: var(--text-size-lg);
+    font-weight: var(--headings-weight);
+
+    border-radius: 50%;
+}
+
+.step-content {
+    padding: var(--content-padding);
+    background: var(--card-background);
+    border: var(--border-width) solid var(--card-border);
+    border-radius: var(--radius-large);
+}
+
+.step-content ul {
+    padding-left: var(--space-6);
+    margin-bottom: 0;
+}
+
+
+/* Paper Type Examples */
+
+.paper-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+.paper-preview {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    background-color: var(--primary-background);
+
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--radius-small);
+
+    margin-bottom: var(--space-4);
+}
+
+
+/* Lined Paper */
+
+.lined-paper {
+    background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 19px,
+        var(--card-border) 19px,
+        var(--card-border) 20px
+    );
+}
+
+
+/* Grid Paper */
+
+.grid-paper {
+    background-image:
+        linear-gradient(
+            var(--card-border) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            var(--card-border) 1px,
+            transparent 1px
+        );
+
+    background-size: 20px 20px;
+}
+
+
+/* Dotted Paper */
+
+.dotted-paper {
+    background-image: radial-gradient(
+        var(--neutral-400) 1px,
+        transparent 1px
+    );
+
+    background-size: 20px 20px;
+}
+
+
+/* Medium Screens */
+
+@media (min-width: 600px) {
+
+    .paper-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Wide Screens */
+
+@media (min-width: 960px) {
+
+    .paper-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .process-list {
+        max-width: 850px;
+        margin-inline: auto;
+    }
+
+}
