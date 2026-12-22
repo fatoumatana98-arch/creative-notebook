@@ -232,3 +232,61 @@ main {
     }
 
 }
+
+
+/* ==========================
+   Homepage Topic Cards
+   ========================== */
+
+.topic-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+.topic-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.topic-card > img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.topic-card .card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.topic-card .card-content a {
+    margin-top: auto;
+}
+
+/* Medium screens */
+
+@media (min-width: 600px) {
+
+    .topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Wide screens */
+
+@media (min-width: 960px) {
+
+    .topic-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .topic-card {
+        grid-column: span 2;
+    }
+
+    .topic-card:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+}
