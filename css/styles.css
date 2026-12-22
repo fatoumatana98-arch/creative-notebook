@@ -290,3 +290,18 @@ main {
     }
 
 }
+
+
+/* ==========================
+   Homepage About Section
+   ========================== */
+
+.about-intro {
+    text-align: center;
+}
+
+.about-intro p {
+    max-width: 65ch;
+    margin-inline: auto;
+    margin-bottom: var(--space-6);
+}
