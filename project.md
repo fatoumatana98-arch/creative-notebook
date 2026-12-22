@@ -86,9 +86,12 @@ welcoming, and educational.
 Visitors should first notice the website's clear typography,
 strong visual hierarchy, and notebook-inspired presentation.
 
-The design will use Playfair Display for headings and
-Source Sans 3 for body text, following the established
-Project 4 design system.
+The website will use Libre Baskerville for headings
+and DM Sans for body text.
+
+The cream, green, and warm earth-tone color palette
+will create a calm, organized, and notebook-inspired
+learning experience.
 
 The color palette, spacing, typography, and reusable
 components will create visual consistency. Individual

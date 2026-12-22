@@ -61,3 +61,9 @@ This repository is a student web design project. Read the project documentation 
 
 * Ask for my approval before changing the website's
   structure, content, or design decisions.
+
+  * `css/tokens.css`: CSS custom properties implementing
+  the design tokens defined in design.md.
+
+* `css/styles.css`: Main stylesheet built on top of
+  tokens.css custom properties.
