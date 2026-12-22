@@ -305,3 +305,15 @@ main {
     margin-inline: auto;
     margin-bottom: var(--space-6);
 }
+
+/* Button contrast on alternate backgrounds */
+
+.alternate a.button {
+    color: var(--button-text);
+    background: var(--button-background);
+}
+
+.alternate a.button:hover {
+    color: var(--button-hover-text);
+    background: var(--button-hover-background);
+}
