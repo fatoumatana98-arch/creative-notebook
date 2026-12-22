@@ -195,3 +195,40 @@ main {
     color: var(--button-text);
 }
 
+
+/* ==========================
+   Homepage Hero
+   ========================== */
+
+.hero {
+    background: var(--alternate-background);
+    color: var(--alternate-text);
+}
+
+.hero-layout {
+    display: grid;
+    gap: var(--grid-gap);
+    align-items: center;
+}
+
+.hero-content p {
+    max-width: 55ch;
+    margin-bottom: var(--space-6);
+}
+
+.hero-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-large);
+}
+
+/* Wide-screen hero */
+
+@media (min-width: 768px) {
+
+    .hero-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
