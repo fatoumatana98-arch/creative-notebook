@@ -1048,3 +1048,50 @@ main {
 .method-card .card-content p:last-child {
     margin-bottom: 0;
 }
+
+
+/* ==========================
+   About Page
+   ========================== */
+
+/* Editorial Reading Layout */
+
+.about-reading {
+    max-width: 850px;
+}
+
+.about-reading h2:not(:first-child) {
+    margin-top: var(--space-8);
+}
+
+
+/* Sources and Credits */
+
+.credits-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+.credits-group {
+    padding-bottom: var(--space-4);
+    border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.credits-group ul {
+    padding-left: var(--space-6);
+}
+
+.credits-group li {
+    margin-bottom: var(--space-2);
+}
+
+
+/* Wide Screens */
+
+@media (min-width: 768px) {
+
+    .credits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
