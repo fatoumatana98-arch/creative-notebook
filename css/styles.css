@@ -317,3 +317,161 @@ main {
     color: var(--button-hover-text);
     background: var(--button-hover-background);
 }
+
+
+/* ==========================
+   Design Principles
+   ========================== */
+
+.principles-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+.principles-grid .card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Medium screens */
+
+@media (min-width: 600px) {
+
+    .principles-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Wide screens */
+
+@media (min-width: 960px) {
+
+    .principles-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==========================
+   Design Principle Illustrations
+   ========================== */
+
+.principle-visual {
+    background: var(--primary-background);
+    border-radius: var(--radius-small);
+    min-height: 140px;
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+}
+
+.principle-visual span {
+    display: block;
+    background: var(--action);
+}
+
+/* Balance */
+
+.balance span {
+    width: 48px;
+    height: 48px;
+}
+
+/* Contrast */
+
+.contrast span {
+    width: 48px;
+    height: 72px;
+}
+
+.contrast span:first-child {
+    background: var(--primary-text);
+}
+
+.contrast span:last-child {
+    background: var(--alternate-background);
+}
+
+/* Emphasis */
+
+.emphasis span {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--brand-200);
+}
+
+.emphasis span:nth-child(2) {
+    width: 56px;
+    height: 56px;
+    background: var(--accent-500);
+}
+
+/* Hierarchy */
+
+.hierarchy {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hierarchy span:nth-child(1) {
+    width: 100%;
+    height: 24px;
+}
+
+.hierarchy span:nth-child(2) {
+    width: 70%;
+    height: 16px;
+}
+
+.hierarchy span:nth-child(3) {
+    width: 45%;
+    height: 8px;
+}
+
+/* Alignment */
+
+.alignment {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.alignment span {
+    height: 12px;
+    background: var(--brand-300);
+}
+
+.alignment span:nth-child(1) {
+    width: 90%;
+}
+
+.alignment span:nth-child(2) {
+    width: 55%;
+}
+
+.alignment span:nth-child(3) {
+    width: 75%;
+}
+
+.alignment span:nth-child(4) {
+    width: 40%;
+}
+
+/* Repetition */
+
+.repetition {
+    display: grid;
+    grid-template-columns: repeat(3, 32px);
+    align-content: center;
+}
+
+.repetition span {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-small);
+}
